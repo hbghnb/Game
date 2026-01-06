@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كوكي كليكر - لعبة النقر على الكوكي</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>كوكي كليكر</h1>
+            <div class="cookie-count">
+                <span id="cookieCount">0</span>
+                <span class="cookie-text">كوكي</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="cookie-container">
+                <div id="cookie" class="cookie">
+                    🍪
+                </div>
+                <div class="click-feedback" id="clickFeedback"></div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-label">كوكي في الثانية:</span>
+                    <span id="cookiesPerSecond">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">إجمالي الكوكي:</span>
+                    <span id="totalCookies">0</span>
+                </div>
+            </div>
+
+            <div class="upgrades">
+                <h2>الترقيات</h2>
+                <div class="upgrade-list">
+                    <div class="upgrade" data-upgrade="cursor">
+                        <div class="upgrade-info">
+                            <div class="upgrade-name">المؤشر</div>
+                            <div class="upgrade-description">ينقر تلقائياً على الكوكي</div>
+                            <div class="upgrade-cost">تكلفة: <span id="cursorCost">15</span> كوكي</div>
+                        </div>
+                        <div class="upgrade-count">العدد: <span id="cursorCount">0</span></div>
+                        <button class="buy-btn" id="buyCursor">شراء</button>
+                    </div>
+
+                    <div class="upgrade" data-upgrade="grandma">
+                        <div class="upgrade-info">
+                            <div class="upgrade-name">الجدة</div>
+                            <div class="upgrade-description">تخبز الكوكي بسرعة</div>
+                            <div class="upgrade-cost">تكلفة: <span id="grandmaCost">100</span> كوكي</div>
+                        </div>
+                        <div class="upgrade-count">العدد: <span id="grandmaCount">0</span></div>
+                        <button class="buy-btn" id="buyGrandma">شراء</button>
+                    </div>
+
+                    <div class="upgrade" data-upgrade="farm">
+                        <div class="upgrade-info">
+                            <div class="upgrade-name">المزرعة</div>
+                            <div class="upgrade-description">تنتج الكوكي من الحقول</div>
+                            <div class="upgrade-cost">تكلفة: <span id="farmCost">1100</span> كوكي</div>
+                        </div>
+                        <div class="upgrade-count">العدد: <span id="farmCount">0</span></div>
+                        <button class="buy-btn" id="buyFarm">شراء</button>
+                    </div>
+
+                    <div class="upgrade" data-upgrade="mine">
+                        <div class="upgrade-info">
+                            <div class="upgrade-name">المنجم</div>
+                            <div class="upgrade-description">يستخرج الكوكي من الأرض</div>
+                            <div class="upgrade-cost">تكلفة: <span id="mineCost">12000</span> كوكي</div>
+                        </div>
+                        <div class="upgrade-count">العدد: <span id="mineCount">0</span></div>
+                        <button class="buy-btn" id="buyMine">شراء</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
